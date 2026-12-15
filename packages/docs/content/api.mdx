@@ -2262,7 +2262,7 @@ const fileSchema = z.file();
 
 fileSchema.check(z.minSize(10_000)); // minimum .size (bytes)
 fileSchema.check(z.maxSize(1_000_000)); // maximum .size (bytes)
-fileSchema.check(z.mime("image/png")); // MIME type
+fileSchema.check(z.mime(["image/png"])); // MIME type
 fileSchema.check(z.mime(["image/png", "image/jpeg"])); // multiple MIME types
 ```
 </Tab>
